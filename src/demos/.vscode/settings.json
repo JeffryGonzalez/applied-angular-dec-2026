@@ -1,0 +1,57 @@
+{
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always",
+    "source.format": "always"
+  },
+
+  "files.autoSave": "onFocusChange",
+  "editor.formatOnSave": true,
+  "eslint.codeActionsOnSave.mode": "all",
+
+  "js/ts.inlayHints.parameterNames.enabled": "literals",
+  "js/ts.inlayHints.variableTypes.enabled": true,
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+  "js/ts.inlayHints.parameterTypes.enabled": true,
+  "js/ts.inlayHints.functionLikeReturnTypes.enabled": true,
+  "js/ts.inlayHints.enumMemberValues.enabled": true,
+  "editor.inlayHints.enabled": "offUnlessPressed",
+
+  "workbench.tree.indent": 19,
+  "explorer.compactFolders": false,
+
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#766903",
+    "activityBar.activeBorder": "#e7e7e7",
+    "activityBar.background": "#766903",
+    "activityBar.foreground": "#e7e7e7",
+    "activityBar.inactiveForeground": "#e7e7e799",
+    "activityBarBadge.background": "#023e37",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "activityBarTop.activeBackground": "#766903",
+    "activityBarTop.activeBorder": "#e7e7e7",
+    "activityBarTop.background": "#766903",
+    "activityBarTop.foreground": "#e7e7e7",
+    "activityBarTop.inactiveForeground": "#e7e7e799",
+    "commandCenter.border": "#e7e7e799",
+    "commandCenter.foreground": "#e7e7e7",
+    "sash.hoverBorder": "#766903",
+    "statusBar.background": "#443d02",
+    "statusBar.debuggingBackground": "#443d02",
+    "statusBar.debuggingForeground": "#e7e7e7",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBar.inactiveBackground": "#443d02",
+    "statusBarItem.hoverBackground": "#766903",
+    "statusBarItem.remoteBackground": "#047c6f",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "titleBar.activeBackground": "#443d02",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#443d0299",
+    "titleBar.inactiveForeground": "#e7e7e799"
+  },
+  "peacock.color": "#443d02"
+}
