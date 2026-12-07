@@ -8,7 +8,7 @@ import { routes } from './app.routes';
   template: `
     <div class="min-h-screen bg-base-200">
       <div class="navbar bg-base-100 shadow-sm">
-        <a class="btn btn-ghost text-xl text-accent" routerLink="/">Applied Angular DEMOS</a>
+        <a class="btn btn-ghost text-xl text-accent" routerLink="/">Demos</a>
         <ul class="menu menu-horizontal px-1">
           @for (lab of labs; track lab.path) {
             <li>
@@ -27,7 +27,7 @@ import { routes } from './app.routes';
 export class App {
   // Nav is generated from the route table so adding a lab is a one-line change
   // in app.routes.ts. See venues/internal/labs.md.
-  protected readonly labs = routes
+  private readonly labs = routes
     .filter((r) => r.title)
     .map((r) => ({ path: r.path ?? '', title: r.title as string }));
 }

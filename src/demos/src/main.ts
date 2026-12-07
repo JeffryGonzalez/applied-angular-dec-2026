@@ -8,6 +8,4 @@ async function enableMocking() {
   return worker.start({ quiet: true, onUnhandledRequest: 'bypass' });
 }
 
-enableMocking().then(() =>
-  bootstrapApplication(App, appConfig).catch((err) => console.error(err)),
-);
+enableMocking().then(() => bootstrapApplication(App, appConfig).catch((err) => console.error(err)));
