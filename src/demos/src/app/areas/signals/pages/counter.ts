@@ -6,10 +6,22 @@ import { Component, computed, effect, signal } from '@angular/core';
   template: `
     <p>Counter</p>
 
+    <div class="join py-4">
+      <button [disabled]="by() === 1" (click)="by.set(1)" class="btn join-item">1</button>
+      <button [disabled]="by() === 3" (click)="by.set(3)" class="btn join-item">3</button>
+      <button [disabled]="by() === 5" (click)="by.set(5)" class="btn join-item">5</button>
+    </div>
+
     <div class="flex flex-row gap-2" [class.border-2]="isEven()">
-      <button (click)="current.update((c) => c - 1)" class="btn btn-error">-</button>
+      <button
+        [disabled]="disableDecrement()"
+        (click)="current.update((c) => c - by())"
+        class="btn btn-error"
+      >
+        -
+      </button>
       <span class="text-xl font-bod">{{ current() }}</span>
-      <button (click)="current.update((c) => c + 1)" class="btn btn-success">+</button>
+      <button (click)="current.update((c) => c + by())" class="btn btn-success">+</button>
     </div>
 
     @let fb = fizzBuzz();
@@ -35,6 +47,7 @@ import { Component, computed, effect, signal } from '@angular/core';
   styles: ``,
 })
 export class Counter {
+  private readonly by = signal<1 | 3 | 5>(1);
   private readonly current = signal(0);
   private readonly isEven = computed(() => {
     // computed (a function) creates a new signal that is based on
@@ -44,6 +57,12 @@ export class Counter {
       return false;
     }
     return current % 2 === 0;
+  });
+
+  private readonly disableDecrement = computed(() => {
+    const current = this.current();
+    const by = this.by();
+    return current - by < 0;
   });
 
   private readonly fizzBuzz = computed(() => {

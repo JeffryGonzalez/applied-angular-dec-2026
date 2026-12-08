@@ -6,6 +6,22 @@ import { Component, signal } from '@angular/core';
   template: `
     <p>Show Some Basic Stuff Here</p>
 
+    <button
+      (click)="shouldBeDisabled.update((d) => !d)"
+      [disabled]="shouldBeDisabled()"
+      class="btn btn-xl"
+      [class.btn-primary]="shouldBeDisabled() === false"
+      [class.btn-ghost]="shouldBeDisabled() === true"
+    >
+      Click Me
+    </button>
+    <button
+      (click)="shouldBeDisabled.update((d) => !d)"
+      [disabled]="shouldBeDisabled() === false"
+      class="btn btn-lg btn-accent"
+    >
+      Toggle Back
+    </button>
     <p>
       Howdy <span>{{ name() }}</span>
     </p>
@@ -37,7 +53,8 @@ import { Component, signal } from '@angular/core';
 })
 export class Basics {
   // private is the default, readonly means don't let me reassign to this elsewhere. name is the name of the variable.
-
+  private readonly hourlyRate = signal(1.83);
+  private readonly shouldBeDisabled = signal(true);
   private readonly name = signal('Jeff');
   private readonly friends = signal(['Sue', 'Mary', 'Tim', 'Fred']);
 
