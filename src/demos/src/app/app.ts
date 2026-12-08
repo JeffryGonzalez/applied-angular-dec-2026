@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { routes } from './app.routes';
+import { counterStore } from './areas/signals/services/counter-store';
 
 @Component({
   selector: 'app-root',
@@ -8,7 +9,7 @@ import { routes } from './app.routes';
   template: `
     <div class="min-h-screen bg-base-200">
       <div class="navbar bg-base-100 shadow-sm">
-        <a class="btn btn-ghost text-xl text-accent" routerLink="/">Demos</a>
+        <a class="btn btn-ghost text-xl text-accent" routerLink="/">Demos </a>
         <ul class="menu menu-horizontal px-1">
           @for (lab of labs; track lab.path) {
             <li>

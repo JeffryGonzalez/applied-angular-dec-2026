@@ -1,8 +1,9 @@
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import {
   provideRouter,
+  withAutoCleanupInjectors,
   withComponentInputBinding,
-  withExperimentalAutoCleanupInjectors,
+  withViewTransitions,
 } from '@angular/router';
 
 import { routes } from './app.routes';
@@ -14,8 +15,10 @@ export const appConfig: ApplicationConfig = {
       routes,
       // A route's providers outlive the route without this. See
       // venues/angular-22.md.
-      withExperimentalAutoCleanupInjectors(),
+      // withExperimentalAutoCleanupInjectors(),
+      withAutoCleanupInjectors(), // this means if you provide a service on a route, it will be destroyed when they leave that route.
       // Route and query parameters arrive as component inputs.
+      withViewTransitions(),
       withComponentInputBinding(),
     ),
   ],
