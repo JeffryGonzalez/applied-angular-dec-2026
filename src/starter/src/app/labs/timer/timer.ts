@@ -1,6 +1,6 @@
-import { Component, computed, effect, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, inject } from '@angular/core';
 import { timerStore } from './timer-store';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-timer',
@@ -19,7 +19,7 @@ import { timerStore } from './timer-store';
           <button class="btn btn-ghost" (click)="store.reset()">Reset</button>
         </div>
 
-        <a class="link link-hover text-sm" routerLink="settings">Settings</a>
+        <a class="link link-hover text-sm" [routerLink]="['settings']">Settings</a>
       </div>
     </div>
   `,
