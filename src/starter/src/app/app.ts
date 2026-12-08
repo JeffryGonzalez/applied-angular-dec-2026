@@ -1,17 +1,20 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { routes } from './app.routes';
+import { StellarOverlayComponent } from '@hypertheory-labs/stellar-ng-devtools';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink],
+  imports: [RouterOutlet, RouterLink, StellarOverlayComponent],
   template: `
     <div class="min-h-screen bg-base-200">
       <div class="navbar bg-base-100 shadow-sm">
         <a class="btn btn-ghost text-xl" routerLink="/">Applied Angular</a>
         <ul class="menu menu-horizontal px-1">
           @for (lab of labs; track lab.path) {
-            <li><a [routerLink]="lab.path">{{ lab.title }}</a></li>
+            <li>
+              <a [routerLink]="lab.path">{{ lab.title }}</a>
+            </li>
           }
         </ul>
       </div>
@@ -19,6 +22,7 @@ import { routes } from './app.routes';
         <router-outlet />
       </main>
     </div>
+    <stellar-overlay />
   `,
   styles: ``,
 })

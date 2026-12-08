@@ -4,8 +4,8 @@ import { Routes } from '@angular/router';
 // You'll add your first entry here in the first lab.
 export const routes: Routes = [
   {
-    path: 'the-timer-that-ticks',
-    title: 'The timer that ticks',
-    loadChildren: () => import('./labs/the-timer-that-ticks/routes'),
+    path: 'timer',
+    title: 'Timer',
+    loadChildren: () => import('./labs/timer/routes').then((r) => r),
   },
 ];
