@@ -9,15 +9,34 @@ import { timerStore } from './timer-store';
     <div class="card bg-base-100 w-96 shadow-sm">
       <div class="card-body">
         <h2 class="card-title">Settings</h2>
-        <ul class="flex flex-row gap-2">
-          @for (preset of settings.entities(); track preset.id) {
-            <li>
-              <button (click)="setFromPreset(preset.minutes)" class="btn btn-accent btn-sm">
-                {{ preset.minutes }}
-              </button>
-            </li>
-          }
-        </ul>
+        <div>
+          <ul class="flex flex-row gap-2">
+            @for (preset of settings.entities(); track preset.id) {
+              <li class="flex flex-row gap-2">
+                <!-- this is bad a11y - what else could we do here? -->
+                <a
+                  routerLink="."
+                  [queryParams]="{ mins: preset.minutes }"
+                  class="btn btn-accent btn-sm"
+                >
+                  {{ preset.minutes }}
+                </a>
+                <button
+                  (click)="settings.removePreset(preset.id)"
+                  class="btn btn-xs btn-error btn-circle"
+                >
+                  X
+                </button>
+                <button
+                  (click)="settings.addFive(preset.id)"
+                  class="btn btn-xs btn-success btn-circle"
+                >
+                  +5
+                </button>
+              </li>
+            }
+          </ul>
+        </div>
 
         <label class="form-control">
           <span class="label-text">Session length (minutes)</span>

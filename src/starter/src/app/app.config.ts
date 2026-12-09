@@ -3,6 +3,7 @@ import {
   provideRouter,
   withAutoCleanupInjectors,
   withComponentInputBinding,
+  withExperimentalAutoCleanupInjectors,
 } from '@angular/router';
 
 import { routes } from './app.routes';
