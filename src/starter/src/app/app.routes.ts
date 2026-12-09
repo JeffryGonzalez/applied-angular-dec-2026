@@ -8,4 +8,9 @@ export const routes: Routes = [
     title: 'Timer',
     loadChildren: () => import('./labs/timer/routes').then((r) => r),
   },
+  {
+    path: 'tools',
+    title: 'Tools',
+    loadChildren: () => import('./labs/tools/routes').then((r) => r),
+  },
 ];

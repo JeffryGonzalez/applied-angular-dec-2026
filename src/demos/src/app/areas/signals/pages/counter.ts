@@ -4,7 +4,7 @@ import { ByValues } from '../types';
 import { FizzBuzz } from '../widgets/fizz-buzz';
 
 @Component({
-  selector: 'app-signals-counter',
+  selector: 'app-jeff-was-here-app-signals-counter',
   imports: [FizzBuzz],
   providers: [],
   template: `

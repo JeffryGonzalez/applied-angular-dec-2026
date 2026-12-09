@@ -1,6 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { RouterLink } from '@angular/router';
-import { SessionSettings } from './session-settings';
+import { Router, RouterLink } from '@angular/router';
 import { timerStore } from './timer-store';
 
 @Component({
@@ -10,6 +9,15 @@ import { timerStore } from './timer-store';
     <div class="card bg-base-100 w-96 shadow-sm">
       <div class="card-body">
         <h2 class="card-title">Settings</h2>
+        <ul>
+          @for (preset of settings.entities(); track preset.id) {
+            <li>
+              <button (click)="setFromPreset(preset.minutes)" class="btn btn-accent btn-sm">
+                {{ preset.minutes }}
+              </button>
+            </li>
+          }
+        </ul>
 
         <label class="form-control">
           <span class="label-text">Session length (minutes)</span>
@@ -36,5 +44,11 @@ export class Settings {
     const value = Number((event.target as HTMLInputElement).value);
 
     this.settings.setMinutes(value);
+  }
+
+  private readonly router = inject(Router);
+  setFromPreset(mins: number) {
+    this.settings.setMinutes(mins);
+    this.router.navigateByUrl('/timer');
   }
 }

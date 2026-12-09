@@ -9,8 +9,10 @@ import {
   withState,
 } from '@ngrx/signals';
 import { clampMinutes } from './clampMinutes';
+import { withTimerPresets } from './timer-store-presets-feature';
 
 export const timerStore = signalStore(
+  withTimerPresets(),
   withStellarDevtools('timerStore', {
     description: 'The store for managing time and session for the timer.',
   }),

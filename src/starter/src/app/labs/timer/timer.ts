@@ -27,9 +27,4 @@ import { RouterLink } from '@angular/router';
 })
 export class Timer {
   private readonly store = inject(timerStore);
-
-  doIt() {
-    const friends = ['Sue', 'Amy', 'Tim', 'Paul', 'Brad'];
-    console.log(friends.toSorted());
-  }
 }
