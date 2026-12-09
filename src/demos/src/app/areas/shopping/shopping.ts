@@ -3,7 +3,7 @@ import { FizzBuzz } from '../signals/widgets/fizz-buzz';
 
 @Component({
   selector: 'app-shopping-home',
-  imports: [FizzBuzz],
+  imports: [],
   template: ``,
   styles: ``,
 })

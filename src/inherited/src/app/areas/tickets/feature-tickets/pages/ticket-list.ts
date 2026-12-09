@@ -1,6 +1,6 @@
 import { Component, computed, inject } from '@angular/core';
-import { AgentsStore } from '../../../agents/data-agents/agents-store';
-import { TicketsStore } from '../../data-tickets/tickets-store';
+import { AgentsStore } from '../../../shared/data-shared/agents-store';
+import { TicketsStore } from '../../../shared/data-shared/tickets-store';
 import { TicketRow } from '../../ui-tickets/ticket-row';
 import { daysSince } from '../../../shared/util-shared/dates';
 

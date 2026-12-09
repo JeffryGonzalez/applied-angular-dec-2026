@@ -1,7 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { routes } from './app.routes';
-import { counterStore } from './areas/signals/services/counter-store';
 
 @Component({
   selector: 'app-root',

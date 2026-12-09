@@ -1,5 +1,5 @@
 import { Component, inject, input, output } from '@angular/core';
-import { AgentsStore } from '../../agents/data-agents/agents-store';
+import { AgentsStore } from '../data-shared/agents-store';
 
 @Component({
   selector: 'app-assignee-picker',

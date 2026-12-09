@@ -2,7 +2,6 @@ import { Routes } from '@angular/router';
 import { Home } from './home';
 import { Basics } from './pages/basics';
 import { Counter } from './pages/counter';
-import { ComponentCommunication } from './pages/component-communication';
 import { Prefs } from './pages/prefs';
 import { counterStore } from './services/counter-store';
 
@@ -25,7 +24,8 @@ export const signalsRoutes: Routes = [
       {
         title: 'Comp. Comms.',
         path: 'cc',
-        component: ComponentCommunication,
+        loadComponent: () =>
+          import('./pages/component-communication').then((c) => c.ComponentCommunication),
       },
       {
         title: 'Prefs',

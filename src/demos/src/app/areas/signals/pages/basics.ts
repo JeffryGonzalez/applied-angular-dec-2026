@@ -22,24 +22,27 @@ import { Component, signal } from '@angular/core';
     >
       Toggle Back
     </button>
-    <p>
-      Howdy <span>{{ name() }}</span>
-    </p>
-    <p>
-      Howdy <span>{{ name() }}</span>
-    </p>
-    <p>
-      Howdy <span>{{ name() }}</span>
-    </p>
-    <p>
-      Howdy <span>{{ name() }}</span>
-    </p>
+    @defer {
+      <p>
+        Howdy <span>{{ name() }}</span>
+      </p>
+      <p>
+        Howdy <span>{{ name() }}</span>
+      </p>
+      <p>
+        Howdy <span>{{ name() }}</span>
+      </p>
+      <p>
+        Howdy <span>{{ name() }}</span>
+      </p>
+    }
 
     <div>
       <button (click)="makeBigger()" class="btn btn-secondary btn-sm">Embiggenate!</button>
       <button (click)="resetName()" class="btn btn-secondary btn-sm">Reset!</button>
     </div>
 
+    @boundary { 
     <ul>
       @for (f of friends(); track f) {
         <li>{{ f }}</li>
@@ -47,6 +50,7 @@ import { Component, signal } from '@angular/core';
         <li>Sad - no friends. You should get out more</li>
       }
     </ul>
+    }
     <button (click)="friends.set([])" class="btn btn-warning">Unfriend them all!</button>
   `,
   styles: ``,

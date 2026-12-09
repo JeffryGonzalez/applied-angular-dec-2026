@@ -1,6 +1,6 @@
 import { Component, computed, inject } from '@angular/core';
-import { AgentsStore } from '../../data-agents/agents-store';
-import { TicketsStore } from '../../../tickets/data-tickets/tickets-store';
+import { AgentsStore } from '../../../shared/data-shared/agents-store';
+import { TicketsStore } from '../../../shared/data-shared/tickets-store';
 
 @Component({
   selector: 'app-agent-list',
