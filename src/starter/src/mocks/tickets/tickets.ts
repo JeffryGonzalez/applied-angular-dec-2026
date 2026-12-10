@@ -55,7 +55,6 @@ const typical = [
 //  4104  status is a value that is not in the documented set
 const lying = [
   {
-    id: 4101,
     subject: 'Badge reader offline at dock 3',
     status: 'open',
     openedOn: '2026-08-11T09:12:00Z',

@@ -10,6 +10,11 @@ import { giftsStore } from '../stores/gifts-store';
   imports: [RouterLink, DatePipe, ListSorter],
   template: `
     <p class="text-2xl font-extrabold text-accent">Plan</p>
+    @if (store.resource.hasValue()) {
+      @if (store.resource.error()) {
+        <p>Something bad happened with the API!</p>
+      }
+    }
     @if (store.resource.isLoading()) {
       <span class="loading loading-ball loading-xl">Getting your stuff!</span>
     } @else {
@@ -21,10 +26,10 @@ import { giftsStore } from '../stores/gifts-store';
               <h2 class="card-title">{{ gift.recipient }}</h2>
               <p>For {{ gift.holiday }} on {{ gift.date | date: 'longDate' }}</p>
 
-              @if (gift.ideas.length) {
+              @if (gift.ideas) {
                 <ul>
-                  @for (thingy of gift.ideas; track thingy.id) {
-                    <li>{{ thingy.description }}</li>
+                  @for (thingy of gift?.ideas; track $index) {
+                    <li>{{ thingy?.description }}</li>
                   }
                 </ul>
               } @else {

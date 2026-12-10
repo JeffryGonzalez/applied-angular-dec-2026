@@ -1,4 +1,4 @@
-import { httpResource } from '@angular/common/http';
+import { HttpClient, httpResource } from '@angular/common/http';
 import {
   patchState,
   signalStore,
@@ -7,20 +7,33 @@ import {
   withProps,
   withState,
 } from '@ngrx/signals';
-import { GiftItemsSchemas, GiftListItem } from '../types';
-import { computed } from '@angular/core';
+import { GiftCreateItem, GiftItemsSchemas, GiftListItem } from '../types';
+import { computed, inject } from '@angular/core';
+import { rxMethod } from '@ngrx/signals/rxjs-interop';
+
+import { pipe, mergeMap, tap, catchError, of } from 'rxjs';
 type SortOptions = 'recipient' | 'date';
 export const giftsStore = signalStore(
   withProps(() => ({
     resource: httpResource<GiftListItem[]>(() => '/api/gift-plans', {
-      parse: GiftItemsSchemas.parse,
+      // parse: GiftItemsSchemas.parse,
     }),
   })),
   withState({
     sortBy: 'name' as SortOptions,
   }),
-  withMethods((store) => ({
+  withMethods((store, client = inject(HttpClient)) => ({
     setSortBy: (by: SortOptions) => patchState(store, { sortBy: by }),
+    addItem: rxMethod<GiftCreateItem>(
+      pipe(
+        mergeMap((item) =>
+          client.post('/api/gift-plans', item).pipe(
+            tap(() => store.resource.reload()),
+            catchError((e) => of(e)),
+          ),
+        ),
+      ),
+    ),
   })),
   withComputed((store) => ({
     sortedList: computed(() => {

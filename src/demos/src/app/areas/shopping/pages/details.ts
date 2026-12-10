@@ -1,6 +1,7 @@
 import { JsonPipe } from '@angular/common';
 import { httpResource } from '@angular/common/http';
 import { Component, input } from '@angular/core';
+import { GiftItemSchema } from '../types';
 
 @Component({
   selector: 'app-shopping-details',
@@ -20,5 +21,7 @@ import { Component, input } from '@angular/core';
 export class Details {
   id = input.required<string>();
 
-  detailsResource = httpResource(() => `/api/gift-plans/${this.id()}`);
+  detailsResource = httpResource(() => `/api/gift-plans/${this.id()}`, {
+    parse: GiftItemSchema.parse,
+  });
 }
