@@ -8,4 +8,9 @@ export const routes: Routes = [
     title: 'Signals Demos',
     loadChildren: () => import('./areas/signals/routes').then((r) => r.signalsRoutes),
   },
+  {
+    path: 'shopping',
+    title: 'Holiday Gifts',
+    loadChildren: () => import('./areas/shopping/routes').then((r) => r.shoppingRoutes),
+  },
 ];

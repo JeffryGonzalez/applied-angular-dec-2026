@@ -1,0 +1,137 @@
+{
+  "uuid": "094fa17c-e761-48f5-88a5-5d36b608ee9d",
+  "lastMigration": 33,
+  "name": "Mockito api",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3001,
+  "hostname": "",
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "1fd0377d-adff-4e9b-8524-db5a9f60cae9",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "",
+      "responses": [
+        {
+          "uuid": "1e77434c-a198-41aa-ba7d-0ad924cc0ed4",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "e4023c09-c8f9-4c34-9d3f-2bdb215dc00c",
+      "type": "crud",
+      "documentation": "",
+      "method": "",
+      "endpoint": "api/gift-plans",
+      "responses": [
+        {
+          "uuid": "5f7b5c27-cf8c-4d26-bb85-787452597111",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "DATABUCKET",
+          "filePath": "",
+          "databucketID": "tmai",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "1fd0377d-adff-4e9b-8524-db5a9f60cae9"
+    },
+    {
+      "type": "route",
+      "uuid": "e4023c09-c8f9-4c34-9d3f-2bdb215dc00c"
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With"
+    }
+  ],
+  "proxyReqHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "proxyResHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "data": [
+    {
+      "uuid": "d5881a41-4774-4c8f-927d-59d3aa6051ed",
+      "id": "tmai",
+      "name": "gift-plan",
+      "documentation": "",
+      "value": "[\n  {\n    \"id\": \"1\",\n    \"recipient\": \"Henry\",\n    \"holiday\": \"Christmas\",\n    \"date\": \"2026-12-25\",\n    \"ideas\": [\n        {\"id\": \"1\", \"description\": \"Bass\" },\n        {\"id\": \"2\", \"description\": \"PS IV\"}\n      ]\n    \n  },\n  {\n    \"id\": \"2\",\n    \"recipient\": \"Stacey\",\n    \"holiday\": \"Birthday\",\n    \"date\": \"2027-04-10\",\n    \"ideas\": []\n  }\n]"
+    }
+  ],
+  "callbacks": []
+}
