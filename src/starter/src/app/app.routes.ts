@@ -13,4 +13,9 @@ export const routes: Routes = [
     title: 'Tools',
     loadChildren: () => import('./labs/tools/routes').then((r) => r),
   },
+  {
+    path: 'api-validations',
+    title: 'Api Validations',
+    loadChildren: () => import('./labs/api-validations/routes').then((r) => r),
+  },
 ];

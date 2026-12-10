@@ -7,12 +7,14 @@ import {
   withProps,
   withState,
 } from '@ngrx/signals';
-import { GiftListItem } from '../types';
+import { GiftItemsSchemas, GiftListItem } from '../types';
 import { computed } from '@angular/core';
 type SortOptions = 'recipient' | 'date';
 export const giftsStore = signalStore(
   withProps(() => ({
-    resource: httpResource<GiftListItem[]>(() => '/api/gift-plans'),
+    resource: httpResource<GiftListItem[]>(() => '/api/gift-plans', {
+      parse: GiftItemsSchemas.parse,
+    }),
   })),
   withState({
     sortBy: 'name' as SortOptions,

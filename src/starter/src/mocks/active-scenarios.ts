@@ -4,9 +4,7 @@
  * Keys are "METHOD endpoint", values are scenario names defined in the handler.
  */
 const activeScenarios: Record<string, string> = {
-  '/api/tickets': 'typical',
-  '/api/tickets/:id/assignee': 'typical',
-  'GET /api/tickets': 'typical',
+  '/api/tickets': 'lying',
 };
 
 export default activeScenarios;

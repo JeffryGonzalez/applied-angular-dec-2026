@@ -7,13 +7,12 @@ import { Component, input } from '@angular/core';
   imports: [JsonPipe],
   template: `
     <p>Details for {{ id() }}</p>
-
-    @if (detailsResource.value()) {
+    @if (detailsResource.hasValue()) {
       <pre>{{ detailsResource.value() | json }}</pre>
-    }
-
-    @if (detailsResource.error()) {
-      <pre>{{ detailsResource.error() }} </pre>
+    } @else if (detailsResource.error()) {
+      <p class="alert alert-error">Error! {{ detailsResource.statusCode() }}</p>
+    } @else if (detailsResource.isLoading()) {
+      <p class="loading loading-bars">loading...</p>
     }
   `,
   styles: ``,

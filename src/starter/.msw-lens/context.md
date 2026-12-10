@@ -1,5 +1,5 @@
 # msw-lens — project context
-generated: 2026-12-06T13:56:53.557Z
+generated: 2026-12-10T17:28:32.265Z
 
 > Drop this file into any LLM conversation for instant context about what
 > is mocked in this project, what scenarios exist, and what is currently active.
@@ -8,7 +8,7 @@ generated: 2026-12-06T13:56:53.557Z
 
 | endpoint | method | active scenario |
 |----------|--------|-----------------|
-| `/api/tickets` | GET | `typical` |
+| `/api/tickets` | GET | `lying` |
 | `/api/tickets/:id/assignee` | PUT | `typical` |
 
 ## Scenario details
@@ -17,8 +17,8 @@ generated: 2026-12-06T13:56:53.557Z
 manifest: `src\mocks\tickets\tickets.yaml`
 > The ticket queue. Feeds the list in the-response-that-lied and the-shape-you-render.
 
-- **typical** ✓ **(active)** — Every field present and the documented type is true. The app works and nothing is learned.
-- **lying** — What the endpoint actually returns in production. Same code, five rows, four different ways of being surprising.
+- **typical** — Every field present and the documented type is true. The app works and nothing is learned.
+- **lying** ✓ **(active)** — What the endpoint actually returns in production. Same code, five rows, four different ways of being surprising.
 - **empty** — No tickets. Verifies whether an empty state exists — it does not, yet.
 - **slow** *(delay: 2000)* — Two second delay. Verifies whether anything is shown while waiting — nothing is.
 - **error** — 500 from the server. Verifies the component says something rather than rendering an empty table.
