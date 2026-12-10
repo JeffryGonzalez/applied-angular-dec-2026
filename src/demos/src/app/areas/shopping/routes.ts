@@ -4,11 +4,13 @@ import { Home } from './pages/home';
 import { Add } from './pages/add';
 import { List } from './pages/list';
 import { Details } from './pages/details';
+import { giftsStore } from './stores/gifts-store';
 
 export const shoppingRoutes: Routes = [
   {
     path: '',
     component: Shopping,
+    providers: [giftsStore],
     children: [
       {
         path: '',

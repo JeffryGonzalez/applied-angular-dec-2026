@@ -1,0 +1,163 @@
+[
+  {
+    "id": "1",
+    "recipient": "Henry Carson",
+    "holiday": "Christmas",
+    "date": "2026-12-25",
+    "ideas": [
+      { "id": "1", "description": "Bass" },
+      { "id": "2", "description": "PS IV" }
+    ]
+  },
+  {
+    "id": "2",
+    "recipient": "Stacey",
+    "holiday": "Birthday",
+    "date": "2027-04-10",
+    "ideas": []
+  },
+  {
+    "id": "3",
+    "recipient": "Maria Rodriguez",
+    "holiday": "Birthday",
+    "date": "2027-02-14",
+    "ideas": [
+      { "id": "1", "description": "Ceramic pasta bowl set" },
+      { "id": "2", "description": "Weekend cooking class" }
+    ]
+  },
+  {
+    "id": "4",
+    "recipient": "Daniel Kim",
+    "holiday": "Christmas",
+    "date": "2026-12-25",
+    "ideas": [
+      { "id": "1", "description": "Noise-canceling headphones" }
+    ]
+  },
+  {
+    "id": "5",
+    "recipient": "Aunt Linda",
+    "holiday": "Mother's Day",
+    "date": "2027-05-09",
+    "ideas": [
+      { "id": "1", "description": "Garden kneeler and tool set" },
+      { "id": "2", "description": "Handwritten family recipe book" }
+    ]
+  },
+  {
+    "id": "6",
+    "recipient": "Priya Shah",
+    "holiday": "Diwali",
+    "date": "2027-10-29",
+    "ideas": [
+      { "id": "1", "description": "Brass diya set" },
+      { "id": "2", "description": "Dark chocolate assortment" }
+    ]
+  },
+  {
+    "id": "7",
+    "recipient": "George and Nina",
+    "holiday": "Wedding Anniversary",
+    "date": "2027-07-18",
+    "ideas": [
+      { "id": "1", "description": "Dinner reservation at a waterfront restaurant" },
+      { "id": "2", "description": "Framed print from their wedding location" }
+    ]
+  },
+  {
+    "id": "8",
+    "recipient": "Owen Mitchell",
+    "holiday": "Graduation",
+    "date": "2027-05-22",
+    "ideas": [
+      { "id": "1", "description": "Compact laptop stand" },
+      { "id": "2", "description": "Professional portfolio case" }
+    ]
+  },
+  {
+    "id": "9",
+    "recipient": "Nora Bennett",
+    "holiday": "Birthday",
+    "date": "2027-09-03",
+    "ideas": [
+      { "id": "1", "description": "Local bookstore gift card" }
+    ]
+  },
+  {
+    "id": "10",
+    "recipient": "The Alvarez Family",
+    "holiday": "Housewarming",
+    "date": "2027-01-16",
+    "ideas": [
+      { "id": "1", "description": "Personalized address sign" },
+      { "id": "2", "description": "Indoor herb garden kit" }
+    ]
+  },
+  {
+    "id": "11",
+    "recipient": "Marcus",
+    "holiday": "Father's Day",
+    "date": "2027-06-20",
+    "ideas": [
+      { "id": "1", "description": "Wireless portable speaker" },
+      { "id": "2", "description": "Tickets to a minor league baseball game" }
+    ]
+  },
+  {
+    "id": "12",
+    "recipient": "Sofia Chen",
+    "holiday": "Baby Shower",
+    "date": "2027-03-27",
+    "ideas": [
+      { "id": "1", "description": "Organic cotton newborn layette" },
+      { "id": "2", "description": "Set of board books" }
+    ]
+  },
+  {
+    "id": "13",
+    "recipient": "Caleb Turner",
+    "holiday": "Birthday",
+    "date": "2027-11-08",
+    "ideas": []
+  },
+  {
+    "id": "14",
+    "recipient": "Emily Park",
+    "holiday": "Valentine's Day",
+    "date": "2027-02-14",
+    "ideas": [
+      { "id": "1", "description": "Reversible cashmere scarf" },
+      { "id": "2", "description": "Museum membership" }
+    ]
+  },
+  {
+    "id": "15",
+    "recipient": "Coach Reynolds",
+    "holiday": "End-of-Season Gift",
+    "date": "2027-05-30",
+    "ideas": [
+      { "id": "1", "description": "Insulated travel tumbler" },
+      { "id": "2", "description": "Team photo in a signed frame" }
+    ]
+  },
+  {
+    "id": "16",
+    "recipient": "Jordan Lewis",
+    "holiday": "Halloween",
+    "date": "2026-10-31",
+    "ideas": [
+      { "id": "1", "description": "Pumpkin carving kit" }
+    ]
+  },
+  {
+    "id": "17",
+    "recipient": "Harper Singh",
+    "holiday": "New Job",
+    "date": "2027-08-02",
+    "ideas": [
+      { "id": "1", "description": "Leather desk pad" },
+      { "id": "2", "description": "Espresso subscription" }
+    ]
+  }
+]
